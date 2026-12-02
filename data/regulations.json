@@ -1,65 +1,103 @@
 {
-  "last_checked": "2026-11-30",
-  "has_updates": true,
-  "update_summary": "พบการเปลี่ยนแปลง: มกษ. 5700 กาแฟโรบัสต้า, ประกาศ สธ. สารพิษตกค้าง, Codex Stan 193 Contaminants, Codex MRL — Coffee Beans (SB 0716) via JMPR",
-  "error_count": 0,
+  "last_checked": "2026-12-02",
+  "has_updates": false,
+  "update_summary": "ไม่พบรายการใหม่ (ตรวจไม่สำเร็จ 6 รายการ)",
+  "error_count": 6,
   "sources": [
     {
-      "updated": true,
-      "detail": "มีการประกาศกำหนดมาตรฐานสินค้าเกษตร มกษ. 5700 กาแฟโรบัสตา ฉบับใหม่ คือ มกษ. 5700-2561 ซึ่งประกาศในราชกิจจานุเบกษาเมื่อวันที่ 14 พฤศจิกายน 2561 โดยเป็นการปรับปรุงแก้ไขจากฉบับเดิม มกษ. 5700-2552.",
-      "version": "มกษ. 5700-2561",
-      "searched": true,
+      "status": "error",
+      "updated": false,
+      "detail": "ไม่สามารถตรวจสอบได้: HTTP Error 429: Too Many Requests",
+      "version": "error",
+      "searched": false,
+      "new_item": "",
+      "evidence_url": "",
       "id": "มกษ_5700",
-      "name": "มกษ. 5700 กาแฟโรบัสต้า",
-      "checked_at": "2026-11-30"
+      "name": "มกษ. 5700 เมล็ดกาแฟโรบัสตา",
+      "known": "มกษ. 5700-2561 เมล็ดกาแฟโรบัสตา (ประกาศในราชกิจจานุเบกษา 14 พ.ย. 2561 แทนที่ มกษ. 5700-2552)",
+      "checked_at": "2026-12-02"
     },
     {
-      "updated": true,
-      "detail": "มีประกาศกระทรวงสาธารณสุข ฉบับที่ 449 พ.ศ. 2567 เรื่อง อาหารที่มีสารพิษตกค้าง (ฉบับที่ 4) ซึ่งออกมาก่อนฉบับที่ 460 พ.ศ. 2568 และประกาศกระทรวงสาธารณสุข (ฉบับที่ 460) พ.ศ. 2568 เรื่อง อาหารที่มีสารพิษตกค้าง ได้ยกเลิกประกาศที่เกี่ยวข้อง 4 ฉบับ รวมถึงฉบับที่ 387 พ.ศ. 2560 และฉบับที่ 393 พ.ศ. 2561.",
-      "version": "ฉบับที่ 449 พ.ศ. 2567 และ ฉบับที่ 460 พ.ศ. 2568",
-      "searched": true,
+      "status": "error",
+      "updated": false,
+      "detail": "ไม่สามารถตรวจสอบได้: HTTP Error 429: Too Many Requests",
+      "version": "error",
+      "searched": false,
+      "new_item": "",
+      "evidence_url": "",
       "id": "สธ_สารพิษ",
-      "name": "ประกาศ สธ. สารพิษตกค้าง",
-      "checked_at": "2026-11-30"
+      "name": "ประกาศ สธ. อาหารที่มีสารพิษตกค้าง",
+      "known": "ประกาศ สธ. ฉบับที่ 460 พ.ศ. 2568 เรื่อง อาหารที่มีสารพิษตกค้าง (ฉบับที่เลขน้อยกว่า 460 ถือว่าเก่ากว่า)",
+      "checked_at": "2026-12-02"
     },
     {
+      "status": "error",
       "updated": false,
-      "detail": "จากการตรวจสอบไม่พบประกาศกระทรวงสาธารณสุขฉบับใหม่หรือแก้ไขค่า Ochratoxin A หรือ Aflatoxin ในกาแฟหลังปี 2566 บนเว็บไซต์ food.fda.moph.go.th ประกาศล่าสุดที่เกี่ยวข้องคือประกาศกระทรวงสาธารณสุข (ฉบับที่ 414) พ.ศ. 2563 เรื่อง มาตรฐานอาหารที่มีสารปนเปื้อน ซึ่งออกมาเมื่อวันที่ 20 พฤษภาคม 2563 และยังคงอ้างอิงมาตรฐาน Codex General Standard for Contaminants and Toxins in Food and Feed (CODEX STAN 193-1995) ฉบับล่าสุด. นอกจากนี้ ยังมีประกาศกระทรวงสาธารณสุข ฉบับที่ 98 (พ.ศ. 2529) เรื่อง มาตรฐานอาหารที่มีสารปนเปื้อน ซึ่งกำหนดปริมาณอะฟลาทอกซินไว้ที่ 20 ไมโครกรัมต่ออาหาร 1 กิโลกรัม. อย่างไรก็ตาม มีบทความและข่าวสารที่กล่าวถึง Ochratoxin A และ Aflatoxin ในกาแฟ รวมถึงงานวิจัยที่เกี่ยวข้อง แต่ยังไม่มีการประกาศแก้ไขค่ามาตรฐานอย่างเป็นทางการหลังปี 2566.",
-      "version": "ประกาศกระทรวงสาธารณสุข (ฉบับที่ 414) พ.ศ. 2563",
-      "searched": true,
+      "detail": "ไม่สามารถตรวจสอบได้: HTTP Error 429: Too Many Requests",
+      "version": "error",
+      "searched": false,
+      "new_item": "",
+      "evidence_url": "",
       "id": "สธ_สารปนเปื้อน",
-      "name": "ประกาศ สธ. สารปนเปื้อน OTA/Aflatoxin",
-      "checked_at": "2026-11-30"
+      "name": "ประกาศ สธ. มาตรฐานอาหารที่มีสารปนเปื้อน",
+      "known": "ประกาศ สธ. ฉบับที่ 414 พ.ศ. 2563 เรื่อง มาตรฐานอาหารที่มีสารปนเปื้อน (ราชกิจจานุเบกษา 20 พ.ค. 2563)",
+      "checked_at": "2026-12-02"
     },
     {
+      "status": "error",
       "updated": false,
-      "detail": "ไม่พบข้อมูลเกี่ยวกับการแก้ไขร่างของ Codex CXC 27-1981 Code of Practice for Coffee ที่ได้รับการรับรองอย่างเป็นทางการหลังปี 2024 ในผลการค้นหา",
-      "version": "",
-      "searched": true,
-      "id": "codex_cxc27",
-      "name": "Codex CXC 27-1981 (SB 07/16)",
-      "checked_at": "2026-11-30"
+      "detail": "ไม่สามารถตรวจสอบได้: HTTP Error 429: Too Many Requests",
+      "version": "error",
+      "searched": false,
+      "new_item": "",
+      "evidence_url": "",
+      "id": "codex_cxc69",
+      "name": "Codex CXC 69-2009 (OTA ในกาแฟ)",
+      "known": "CXC 69-2009 Code of Practice for the Prevention and Reduction of Ochratoxin A Contamination in Coffee (adopted 2009; no later revision known)",
+      "checked_at": "2026-12-02"
     },
     {
-      "updated": true,
-      "detail": "Codex Stan 193 ได้รับการแก้ไขในปี 2024 และ 2025 แต่การแก้ไขดังกล่าวไม่ได้ระบุถึงขีดจำกัดของ Ochratoxin A (OTA) หรือ Aflatoxin ในเมล็ดกาแฟโดยเฉพาะ อย่างไรก็ตาม มีการเรียกร้องข้อมูลเกี่ยวกับ Aflatoxin ในธัญพืชในปี 2026 เพื่อสนับสนุนการพิจารณาขีดจำกัดสูงสุดในอนาคต",
-      "version": "2025",
-      "searched": true,
+      "status": "error",
+      "updated": false,
+      "detail": "ไม่สามารถตรวจสอบได้: HTTP Error 429: Too Many Requests",
+      "version": "error",
+      "searched": false,
+      "new_item": "",
+      "evidence_url": "",
       "id": "codex_stan193",
-      "name": "Codex Stan 193 Contaminants",
-      "checked_at": "2026-11-30"
+      "name": "Codex STAN 193 (สารปนเปื้อน)",
+      "known": "CXS 193-1995 is amended regularly; amendments through 2022 are known. No ochratoxin A maximum level for coffee is known.",
+      "checked_at": "2026-12-02"
     },
     {
-      "updated": true,
-      "detail": "JMPR 2024 ได้เสนอ MRL ใหม่สำหรับ pydiflumetofen ในเมล็ดกาแฟ (SB 0716) ที่ 0.2 mg/kg และ JMPR 2025 ได้เสนอ MRL ใหม่สำหรับ tiafenacil ในเมล็ดกาแฟ (SB 0716) ที่ 0.01* mg/kg. นอกจากนี้ JMPR 2026 ยังได้เสนอ MRL ใหม่สำหรับ bixafen ที่ 1.5 mg/kg และ cyclobutrifluram ที่ 0.05 mg/kg สำหรับเมล็ดกาแฟ (SB 0716) อีกด้วย",
-      "version": "2024, 2025, 2026",
-      "searched": true,
+      "status": "error",
+      "updated": false,
+      "detail": "ไม่สามารถตรวจสอบได้: HTTP Error 429: Too Many Requests",
+      "version": "error",
+      "searched": false,
+      "new_item": "",
+      "evidence_url": "",
       "id": "codex_cxl",
-      "name": "Codex MRL — Coffee Beans (SB 0716) via JMPR",
-      "checked_at": "2026-11-30"
+      "name": "Codex MRL เมล็ดกาแฟ (SB 0716)",
+      "known": "Codex pesticide MRL table for coffee beans (SB 0716), checked 1 Dec 2026: 53 substances, newest entry pydiflumetofen 0.2 mg/kg (year 2025). Tiafenacil and carbendazim are not listed.",
+      "checked_at": "2026-12-02"
     }
   ],
+  "reported": {},
   "changelog": [
+    {
+      "date": "2026-12-02",
+      "has_updates": false,
+      "summary": "ไม่พบรายการใหม่ (ตรวจไม่สำเร็จ 6 รายการ)",
+      "errors": [
+        "มกษ. 5700 เมล็ดกาแฟโรบัสตา",
+        "ประกาศ สธ. อาหารที่มีสารพิษตกค้าง",
+        "ประกาศ สธ. มาตรฐานอาหารที่มีสารปนเปื้อน",
+        "Codex CXC 69-2009 (OTA ในกาแฟ)",
+        "Codex STAN 193 (สารปนเปื้อน)",
+        "Codex MRL เมล็ดกาแฟ (SB 0716)"
+      ]
+    },
     {
       "date": "2026-11-30",
       "has_updates": true,
@@ -172,12 +210,6 @@
     },
     {
       "date": "2026-08-17",
-      "has_updates": false,
-      "summary": "ตรวจสอบครบทุกรายการ ไม่พบการเปลี่ยนแปลง",
-      "errors": []
-    },
-    {
-      "date": "2026-08-10",
       "has_updates": false,
       "summary": "ตรวจสอบครบทุกรายการ ไม่พบการเปลี่ยนแปลง",
       "errors": []
