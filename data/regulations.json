@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "has_updates": false,
   "update_summary": "ไม่พบรายการใหม่ (ตรวจไม่สำเร็จ 6 รายการ)",
   "error_count": 6,
@@ -15,7 +15,7 @@
       "id": "มกษ_5700",
       "name": "มกษ. 5700 เมล็ดกาแฟโรบัสตา",
       "known": "มกษ. 5700-2561 เมล็ดกาแฟโรบัสตา (ประกาศในราชกิจจานุเบกษา 14 พ.ย. 2561 แทนที่ มกษ. 5700-2552)",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-03"
     },
     {
       "status": "error",
@@ -28,7 +28,7 @@
       "id": "สธ_สารพิษ",
       "name": "ประกาศ สธ. อาหารที่มีสารพิษตกค้าง",
       "known": "ประกาศ สธ. ฉบับที่ 460 พ.ศ. 2568 เรื่อง อาหารที่มีสารพิษตกค้าง (ฉบับที่เลขน้อยกว่า 460 ถือว่าเก่ากว่า)",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-03"
     },
     {
       "status": "error",
@@ -41,7 +41,7 @@
       "id": "สธ_สารปนเปื้อน",
       "name": "ประกาศ สธ. มาตรฐานอาหารที่มีสารปนเปื้อน",
       "known": "ประกาศ สธ. ฉบับที่ 414 พ.ศ. 2563 เรื่อง มาตรฐานอาหารที่มีสารปนเปื้อน (ราชกิจจานุเบกษา 20 พ.ค. 2563)",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-03"
     },
     {
       "status": "error",
@@ -54,7 +54,7 @@
       "id": "codex_cxc69",
       "name": "Codex CXC 69-2009 (OTA ในกาแฟ)",
       "known": "CXC 69-2009 Code of Practice for the Prevention and Reduction of Ochratoxin A Contamination in Coffee (adopted 2009; no later revision known)",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-03"
     },
     {
       "status": "error",
@@ -67,7 +67,7 @@
       "id": "codex_stan193",
       "name": "Codex STAN 193 (สารปนเปื้อน)",
       "known": "CXS 193-1995 is amended regularly; amendments through 2022 are known. No ochratoxin A maximum level for coffee is known.",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-03"
     },
     {
       "status": "error",
@@ -80,11 +80,24 @@
       "id": "codex_cxl",
       "name": "Codex MRL เมล็ดกาแฟ (SB 0716)",
       "known": "Codex pesticide MRL table for coffee beans (SB 0716), checked 1 Dec 2026: 53 substances, newest entry pydiflumetofen 0.2 mg/kg (year 2025). Tiafenacil and carbendazim are not listed.",
-      "checked_at": "2026-12-02"
+      "checked_at": "2026-12-03"
     }
   ],
   "reported": {},
   "changelog": [
+    {
+      "date": "2026-12-03",
+      "has_updates": false,
+      "summary": "ไม่พบรายการใหม่ (ตรวจไม่สำเร็จ 6 รายการ)",
+      "errors": [
+        "มกษ. 5700 เมล็ดกาแฟโรบัสตา",
+        "ประกาศ สธ. อาหารที่มีสารพิษตกค้าง",
+        "ประกาศ สธ. มาตรฐานอาหารที่มีสารปนเปื้อน",
+        "Codex CXC 69-2009 (OTA ในกาแฟ)",
+        "Codex STAN 193 (สารปนเปื้อน)",
+        "Codex MRL เมล็ดกาแฟ (SB 0716)"
+      ]
+    },
     {
       "date": "2026-12-02",
       "has_updates": false,
@@ -204,12 +217,6 @@
     },
     {
       "date": "2026-08-24",
-      "has_updates": false,
-      "summary": "ตรวจสอบครบทุกรายการ ไม่พบการเปลี่ยนแปลง",
-      "errors": []
-    },
-    {
-      "date": "2026-08-17",
       "has_updates": false,
       "summary": "ตรวจสอบครบทุกรายการ ไม่พบการเปลี่ยนแปลง",
       "errors": []
