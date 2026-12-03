@@ -209,8 +209,8 @@ footer a:hover{color:rgba(255,255,255,.8)}
         <a class="src-link" href="https://www.acfs.go.th/standard/" target="_blank">
           <span class="src-ico">🌿</span><div><div class="src-name">มกอช. — มาตรฐานสินค้าเกษตร</div><div class="src-desc">acfs.go.th · มกษ. 5700, 9002 และ พ.ร.บ. มาตรฐานสินค้าเกษตร</div></div>
         </a>
-        <a class="src-link" href="https://codex.fao.org/" target="_blank">
-          <span class="src-ico">🌐</span><div><div class="src-name">Codex Alimentarius — Standards</div><div class="src-desc">codex.fao.org · STAN 193, CXC 69-2009, MRL กาแฟ</div></div>
+        <a class="src-link" href="https://codex.fao.org/codex-committees/general-subject-committees/cccf/related-codex-texts" target="_blank">
+          <span class="src-ico">🌐</span><div><div class="src-name">Codex — ข้อความของคณะกรรมการสารปนเปื้อน (CCCF)</div><div class="src-desc">codex.fao.org · STAN 193, CXC 69-2009</div></div>
         </a>
         <div style="font-size:11px;color:var(--gray500);margin-top:8px;padding:8px 10px;background:var(--amberbg);border-radius:var(--rsm);border:1px solid #f0d880;">
           💡 URL ที่มี <strong style="color:#b03232">🔴 PDF</strong> ในตารางชี้ตรงถึงเอกสาร — URL ที่มีเฉพาะ ↗ ชี้ไปหน้าหมวดหมู่ (เว็บราชการไม่มีลิงก์ตรงถึงเอกสาร)
@@ -289,8 +289,8 @@ const REGS = [
     scope:'ฉ.414 ข้อ 4(2) ให้ใช้ค่าตามมาตรฐานนี้กับสารปนเปื้อนที่ไม่มีในบัญชี — ยังไม่พบค่า OTA เฉพาะกาแฟในมาตรฐานนี้ (ควรตรวจที่ต้นฉบับ)',
     ver:'CXS 193-1995 (แก้ไขเป็นระยะ)',
     chips:['อ้างโดย ฉ.414','ตรวจค่าของกาแฟที่ต้นฉบับ'],
-    links:[ { url:'https://codex.fao.org/', lbl:'↗ Codex (เว็บใหม่)' } ],
-    note:'⚠ รอลิงก์หน้ามาตรฐานโดยตรงบน codex.fao.org'
+    links:[ { url:'https://codex.fao.org/codex-committees/general-subject-committees/cccf/related-codex-texts', lbl:'↗ Codex CCCF — ข้อความที่เกี่ยวข้อง' } ],
+    note:'ค้นคำว่า 193 ในหน้า CCCF เพื่อเปิดตัวมาตรฐาน'
   },
   { cat:'codex', src:['codex_cxc69'],
     name:'Codex CXC 69-2009 — Code of Practice for the Prevention and Reduction of Ochratoxin A Contamination in Coffee',
@@ -298,10 +298,9 @@ const REGS = [
     ver:'CXC 69-2009',
     chips:['ป้องกัน OTA','ความชื้นเมล็ด ≤12.5%','การแปรรูป/ตาก/เก็บรักษา'],
     links:[
-      { url:'https://ico.org/documents/ed-2074p-ota.pdf', lbl:'🔴 PDF (สำเนา ICO)', pdf:true },
-      { url:'https://codex.fao.org/', lbl:'↗ Codex (เว็บใหม่)' },
-    ],
-    note:'⚠ รอลิงก์หน้าเอกสารบน codex.fao.org'
+      { url:'https://codex.fao.org/restapi/searchstandard/CXC_069e.pdf?lang=en&id=501', lbl:'🔴 PDF Codex (CXC 69-2009)', pdf:true },
+      { url:'https://codex.fao.org/codex-committees/general-subject-committees/cccf/related-codex-texts', lbl:'↗ Codex CCCF — ข้อความที่เกี่ยวข้อง' },
+    ]
   },
   { cat:'codex', src:['codex_cxl'],
     name:'Codex MRL สารพิษตกค้างในเมล็ดกาแฟ (SB 0716 — Coffee beans)',
