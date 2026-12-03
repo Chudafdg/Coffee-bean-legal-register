@@ -14,6 +14,29 @@ DATA_FILE = "data/regulations.json"
 TH_TZ = timezone(timedelta(hours=7))  # ใช้วันที่ตามเวลาไทย ไม่ใช่ UTC
 
 
+class QuotaExhausted(Exception):
+    """โควตารายวันของ Gemini หมด — ลองซ้ำก็ไม่หาย"""
+
+
+QUOTA_DEAD = {"flag": False}
+
+
+def describe_429(body):
+    """สรุปสาเหตุ 429 จากที่ Google ส่งกลับ (เฉพาะข้อความและชื่อโควตา)"""
+    msg, ids = "", []
+    try:
+        err = json.loads(body).get("error", {})
+        msg = str(err.get("message", ""))[:160]
+        for d in err.get("details", []) or []:
+            for v in d.get("violations", []) or []:
+                qid = v.get("quotaId")
+                if qid:
+                    ids.append(f"{qid} (limit {v.get('quotaValue', '?')})")
+    except Exception:
+        msg = str(body)[:160]
+    return msg, ids
+
+
 def today_th():
     return datetime.now(TH_TZ).date()
 
@@ -95,6 +118,10 @@ def call_gemini(prompt, max_retries=3):
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="ignore")
             if e.code == 429:
+                msg, ids = describe_429(err_body)
+                print(f"  ⚠ 429: {msg} | {', '.join(ids) if ids else 'ไม่ระบุ quotaId'}")
+                if any("PerDay" in i for i in ids) or "per day" in msg.lower():
+                    raise QuotaExhausted("โควตารายวันของ Gemini หมด (429) " + (ids[0] if ids else ""))
                 wait = 60 * (attempt + 1)
                 print(f"  ⚠ Rate limit 429 attempt {attempt+1}/{max_retries} — พัก {wait}s...")
                 if attempt < max_retries - 1:
@@ -133,8 +160,13 @@ def check_source(source):
     prompt = (f"{SYSTEM_PROMPT}\n\n"
               f"สิ่งที่เรารู้แล้ว (ไม่ต้องรายงานซ้ำ): {source['known']}\n\n"
               f"คำถาม: {source['check_prompt']}")
+    if QUOTA_DEAD["flag"]:
+        return error_result("ข้าม: โควตารายวันของ Gemini หมดแล้ว (ดูสาเหตุที่รายการแรกที่ error)")
     try:
         text, grounded = call_gemini(prompt)
+    except QuotaExhausted as e:
+        QUOTA_DEAD["flag"] = True
+        return error_result(str(e)[:160])
     except Exception as e:
         return error_result(f"ไม่สามารถตรวจสอบได้: {str(e)[:80]}")
 
@@ -165,6 +197,7 @@ def check_source(source):
 
 
 def check_regulations():
+    QUOTA_DEAD["flag"] = False
     today = str(today_th())
     print(f"เริ่มตรวจสอบวันที่: {today} | Model: {GEMINI_MODEL}")
     print("=" * 50)
@@ -204,7 +237,7 @@ def check_regulations():
                  "none": "✓ ไม่พบฉบับใหม่", "error": "✗ error"}[result["status"]]
         print(f"  {label}: {result.get('new_item') or result.get('detail','')}")
 
-        if i < len(SOURCES) - 1:
+        if i < len(SOURCES) - 1 and not QUOTA_DEAD["flag"]:
             print("  ⏳ พัก 15s ก่อนรายการถัดไป...")
             time.sleep(15)
 
